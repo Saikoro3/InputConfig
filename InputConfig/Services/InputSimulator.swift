@@ -150,6 +150,7 @@ final class InputSimulator: @unchecked Sendable {
         case 225, 229: return .maskShift
         case 226, 230: return .maskAlternate
         case 227, 231: return .maskCommand
+        case 314: return .maskSecondaryFn
         default: return nil
         }
     }
@@ -190,6 +191,7 @@ final class InputSimulator: @unchecked Sendable {
     private static let modifierHIDCodes: Set<Int> = [
         224, 225, 226, 227, // left Control, Shift, Option, Command
         228, 229, 230, 231, // right Control, Shift, Option, Command
+        314,                // Fn / Globe
     ]
 
     /// macOS marks the four arrow keys as numeric-pad keys. The symbolic

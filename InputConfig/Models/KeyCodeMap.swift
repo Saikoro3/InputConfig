@@ -66,6 +66,7 @@ struct KeyCodeMap {
             KeyEntry(code: 230, name: "Alt / Option (Right)", group: "Modifier Keys"),
             KeyEntry(code: 224, name: "Ctrl (Left)", group: "Modifier Keys"),
             KeyEntry(code: 228, name: "Ctrl (Right)", group: "Modifier Keys"),
+            KeyEntry(code: 314, name: "Fn / Globe", group: "Modifier Keys"),
         ])
 
         // Other Keys
@@ -279,5 +280,6 @@ struct KeyCodeMap {
         229: 0x3C, // Shift Right
         230: 0x3D, // Option Right
         231: 0x36, // Command Right
+        314: 0x3F, // Fn / Globe (kVK_Function)
     ]
 }

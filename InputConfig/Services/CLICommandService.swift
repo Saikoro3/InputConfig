@@ -477,7 +477,7 @@ final class CLICommandService {
     }
 
     private func outputActions(_ alias: String, hold: Bool = false) throws -> ([OutputAction], [MacroStep]?) {
-        let keys = ["enter": 40, "escape": 41, "backspace": 42, "tab": 43, "space": 44,
+        let keys = ["enter": 40, "escape": 41, "backspace": 42, "tab": 43, "space": 44, "fn": 314,
                     "arrow-right": 79, "arrow-left": 80, "arrow-down": 81, "arrow-up": 82]
         if let code = keys[alias] { return ([OutputAction(type: .key, keyCode: code)], nil) }
         if alias == "left-click" { return ([OutputAction(type: .mouseButton, mouseButtonIndex: 0)], nil) }
